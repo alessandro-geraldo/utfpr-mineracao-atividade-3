@@ -1,0 +1,16 @@
+Etapa,Atributo,MAE_validacao
+1,OverallQual,31087.72
+2,GrLivArea,25944.08
+3,MSSubClass,22629.71
+4,BsmtFinSF1,20972.0
+5,YearRemodAdd,19589.94
+6,GarageYrBlt,18973.13
+7,BsmtCond,18531.92
+8,LotArea,18048.86
+9,Condition1,17838.56
+10,PoolQC,17665.66
+11,YearBuilt,17508.4
+12,Functional,17285.93
+13,GarageCars,17034.46
+14,CentralAir,16756.29
+15,BsmtExposure,16536.59
